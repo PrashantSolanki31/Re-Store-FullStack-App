@@ -1,0 +1,24 @@
+# .NET build and VS files
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.dbmdl
+*.log
+*.vsidx
+*.VC.db
+*.vscode/
+
+# React build and dependencies
+node_modules/
+build/
+dist/
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Other
+Thumbs.db
+.DS_Store
